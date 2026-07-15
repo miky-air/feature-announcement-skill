@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Announcement"
+  short_description: "Write concise internal launch announcements in Chinese"
+  default_prompt: "Use $feature-announcement to write a concise Chinese internal announcement for a newly launched feature."
