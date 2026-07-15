@@ -1,6 +1,6 @@
 ---
 name: feature-announcement
-description: Write concise Chinese internal promotional articles for feature launches, version updates, experience improvements, service changes, and employee-facing activity notices. Use when the user wants a short internal announcement, launch copy, 企业微信推文文案, 功能上线宣传, or asks for the light, conversational "好消息宣发体" style. Keep the copy actionable, colleague-friendly, and within 200 Chinese characters. Always present a draft for explicit user confirmation before returning a publish-ready version or taking any publishing action.
+description: Write concise Chinese internal promotional articles for feature launches, version updates, experience improvements, service changes, and employee-facing activity notices. Use when the user wants a short internal announcement, launch copy, 功能上线宣传, or asks for the light, conversational "好消息宣发体" style. Keep the copy actionable, colleague-friendly, and within 200 Chinese characters. Always present a draft for explicit user confirmation before returning a publish-ready version or taking any publishing action.
 ---
 
 # Feature Announcement
